@@ -1,0 +1,18 @@
+
+> aimoneymentor-frontend@1.0.0 dev
+> next dev
+
+▲ Next.js 16.2.1 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.56.1:3000
+✓ Ready in 691ms
+
+○ Compiling / ...
+ GET / 200 in 24.5s (next.js: 21.4s, application-code: 3.1s)
+○ Compiling /register ...
+ GET /register 200 in 6.8s (next.js: 6.5s, application-code: 289ms)
+ GET /onboarding 200 in 3.6s (next.js: 3.2s, application-code: 372ms)
+○ Compiling /dashboard ...
+ GET /dashboard 200 in 13.2s (next.js: 12.7s, application-code: 509ms)
+
+c:\Users\abira\OneDrive\Pictures\Desktop\AiMoneyMentor\frontend>
